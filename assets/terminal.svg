@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1000" height="450" rx="14"/></clipPath>
+  </defs>
+  <g xml:space="preserve" style="white-space:pre" clip-path="url(#r)" font-family="Consolas, Menlo, monospace" font-size="18">
+    <rect width="1000" height="450" fill="url(#bg)"/>
+    <rect width="1000" height="40" fill="#1f2937"/>
+    <circle cx="26" cy="20" r="7" fill="#ff5f56"/>
+    <circle cx="50" cy="20" r="7" fill="#ffbd2e"/>
+    <circle cx="74" cy="20" r="7" fill="#27c93f"/>
+    <text x="500" y="26" text-anchor="middle" fill="#8b949e" font-size="14">dimitris — zsh</text>
+
+    <text x="30" y="84" fill="#27c93f">&gt; <tspan fill="#00f0ff">~</tspan><tspan fill="#c9d1d9"> whoami</tspan></text>
+    <text x="30" y="110" fill="#c9d1d9">Dimitris Vogiatzis, full-stack software engineer</text>
+
+    <text x="30" y="150" fill="#27c93f">&gt; <tspan fill="#00f0ff">~</tspan><tspan fill="#c9d1d9"> cat stack.txt</tspan></text>
+    <text x="30" y="176" fill="#8b949e">languages <tspan fill="#3178c6">TypeScript</tspan> <tspan fill="#f7df1e">JavaScript</tspan> <tspan fill="#ffd43b">Python</tspan> <tspan fill="#c9d1d9">SQL</tspan></text>
+    <text x="30" y="202" fill="#8b949e">frontend  <tspan fill="#61dafb">React</tspan> <tspan fill="#c9d1d9">Next.js</tspan> <tspan fill="#a78bfa">Vite</tspan> <tspan fill="#38bdf8">Tailwind CSS</tspan></text>
+    <text x="30" y="228" fill="#8b949e">backend   <tspan fill="#68a063">Node.js</tspan> <tspan fill="#05998b">FastAPI</tspan> <tspan fill="#3ecf8e">Supabase</tspan> <tspan fill="#ffca28">Firebase</tspan></text>
+    <text x="30" y="254" fill="#8b949e">data      <tspan fill="#5b9bd5">PostgreSQL (RLS, migrations)</tspan> <tspan fill="#dc382d">Redis</tspan> <tspan fill="#c9d1d9">SQLite</tspan></text>
+
+    <text x="30" y="294" fill="#27c93f">&gt; <tspan fill="#00f0ff">~</tspan><tspan fill="#c9d1d9"> cat shipped.txt</tspan></text>
+    <text x="30" y="320" fill="#c9d1d9">4 client products for UK and Greek clients, 3,273 live bookings</text>
+
+    <text x="30" y="360" fill="#27c93f">&gt; <tspan fill="#00f0ff">~</tspan><tspan fill="#c9d1d9"> cat status.txt</tspan></text>
+    <text x="30" y="386" fill="#c9d1d9">Alexandroupoli, Greece. EU citizen. Open to remote work.</text>
+
+    <text x="30" y="426" fill="#27c93f">&gt; <tspan fill="#00f0ff">~</tspan><tspan fill="#00f0ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/> _</tspan></text>
+  </g>
+  <rect x="1" y="1" width="998" height="448" rx="14" fill="none" stroke="#30363d"/>
+</svg>
